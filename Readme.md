@@ -1,3 +1,17 @@
+# RAG-Based AI Teaching Assistant
+
+This project is a Retrieval-Augmented Generation (RAG) based AI Teaching Assistant
+that allows users to ask questions from their own video-based learning content.
+
+## How This Project Works
+
+Video Files  
+→ Audio Extraction  
+→ Speech to Text (JSON)  
+→ Vector Embeddings  
+→ Context Retrieval  
+→ LLM Response  
+
 # How to use this RAG AI Teaching Assistant on you own data
 ## Step 1- Collect your videos
 Move all your video files to video folder
