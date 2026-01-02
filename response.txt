@@ -1,0 +1,5 @@
+The Python programming language is taught throughout the entire course, but it seems like the specific content of each lesson might be different.
+
+However, for your question about where Python is taught in this course, I found a relevant part in Lesson 8. At around 13 seconds into the video, Al Sweigart mentions that he's using the Python programming language. 
+
+If you're interested in learning more about how Python works or seeing examples of code, I can guide you to that section. Would you like me to do that?
